@@ -6,7 +6,7 @@ This will hold info on the software setup of the project. These step by step ins
 * Install the Arduino IDE from [here](https://www.arduino.cc/en/software/) with a base configuration to your "Documents" folder
 
 * Download the latest zipped project from the main GitHub page:
-  * Click on "code" and then "Download ZIP"
+  * Click on "Code" and then "Download ZIP"
   * Once done, extract the files to your "Documents" folder or somewhere accessible.
 
 * Add the required libraries to your local Arduino IDE workspace:
