@@ -14,7 +14,3 @@ This will hold info on the software setup of the project. These step by step ins
   * Navigate to your "Documents/Arduino/libraries" and delete the current contents. Now paste the copied contents in this folder.
 
 ***
-
-
-* Open the main ClearCore sketch in Arduino IDE
-  * Go into the extracted folder "Saw-Fence-Reboot-Automation-main/Main-Saw-Fence-ClearCore" and open the top "Main-Saw-Fence-ClearCore.ino" file
