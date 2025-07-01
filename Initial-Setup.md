@@ -7,8 +7,8 @@ This will hold info on the software setup of the project. These step by step ins
 This project supports the following hardware and mechanisms:
 * ClearCore Controller
 * Screen options:
-  * 4D Systems `Gen4-uLCD-43D-CLB` Screen paired with the `4D ClearCore Adaptor`
-  * `Arduino Giga` paired with `Arduino® GIGA Display Shield`
+  * 4D Systems `Gen4-uLCD-43D-CLB` Screen paired with the 4D ClearCore Adaptor
+  * Arduino Giga paired with Arduino® GIGA Display Shield
 * Motor options:
   * ClearPath MC Motor type
   * Clearpath SD Motor type
